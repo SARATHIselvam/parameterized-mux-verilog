@@ -1,0 +1,21 @@
+vsim tb_PMUX.v
+# OpenFile tb_PMUX.v
+add wave *
+run -all
+# No Design Loaded!
+vsim work.tb_PMUX
+# vsim work.tb_PMUX 
+# Start time: 15:15:04 on Jan 11,2026
+# Loading work.tb_PMUX
+# Loading work.PMUX
+add wave *
+run -all
+# Starting Parameterized MUX test
+# PASS sel=0 out=2
+# PASS sel=1 out=5
+# PASS sel=2 out=6
+# PASS sel=3 out=5
+# ** Note: $finish    : D:/Quartus_Projects/Parameterized_MUX/tb_PMUX.v(23)
+#    Time: 40 ps  Iteration: 0  Instance: /tb_PMUX
+# 1
+# Break in Module tb_PMUX at D:/Quartus_Projects/Parameterized_MUX/tb_PMUX.v line 23
